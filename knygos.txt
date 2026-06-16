@@ -1,0 +1,15 @@
+1;Altoriu sesely;Vincas Mykolaitis-Putinas;1933;1
+2;Balta drobule;Antanas Skema;1958;1
+3;Dievu miskas;Balys Sruoga;1957;0
+4;Metai;Kristijonas Donelaitis;1818;1
+5;Anykciu silelis;Antanas Baranauskas;1861;1
+6;Sename dvare;Satrijos Ragana;1922;0
+7;Haris Poteris ir isminties akmuo;J. K. Rowling;1997;1
+8;Mazasis princas;Antoine de Saint-Exupery;1943;1
+9;Alchemikas;Paulo Coelho;1988;0
+10;Gyvuliu ukis;George Orwell;1945;1
+11;1984;George Orwell;1949;1
+12;Kliudziiau;Jonas Biliunas;1906;0
+13;Dede ir dediene;Juozas Tumas-Vaizgantas;1920;1
+14;Silva rerum;Kristina Sabaliauskaite;2008;1
+15;Pietinia kronikas;Rimantas Kmita;2016;1
